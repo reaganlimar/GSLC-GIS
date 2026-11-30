@@ -1,0 +1,5 @@
+Metode,ME,MAE,RMSE
+IDW (p=2),4.071,13.172,15.15
+Ordinary Kriging,2.117,7.678,8.391
+Spline (Thin Plate),2.579,6.975,8.465
+Nearest Neighbor,8.75,13.25,14.897

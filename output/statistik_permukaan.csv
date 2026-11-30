@@ -1,0 +1,5 @@
+,Min,Max,Rata-rata,Std,% sel < min obs,% sel > max obs,Jumlah nilai unik,Gradien maks,Gradien median
+IDW (p=2),25.0,78.0,48.28,10.387,0.0,0.0,40382.0,19.933,5.595
+Ordinary Kriging,23.031,78.0,44.068,14.81,9.059,0.0,40385.0,14.996,6.726
+Spline (Thin Plate),-4.477,78.951,41.909,18.31,20.306,0.572,40390.0,14.411,9.267
+Nearest Neighbor,25.0,78.0,45.735,15.98,0.0,0.0,12.0,494.975,0.0

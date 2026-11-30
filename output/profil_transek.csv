@@ -1,0 +1,9 @@
+Transek,Metode,Min,Max,Lompatan_maks_per_langkah,Jumlah_lompatan_>1
+Transek A,IDW (p=2),25.072,69.107,0.272,0
+Transek A,Ordinary Kriging,23.469,70.784,0.205,0
+Transek A,Spline (Thin Plate),18.809,74.052,0.21,0
+Transek A,Nearest Neighbor,25.0,78.0,35.0,5
+Transek B,IDW (p=2),32.0,66.675,0.281,0
+Transek B,Ordinary Kriging,24.549,74.436,0.201,0
+Transek B,Spline (Thin Plate),15.303,77.675,0.211,0
+Transek B,Nearest Neighbor,32.0,78.0,23.0,4
